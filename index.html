@@ -141,6 +141,13 @@
   .message p { color: #e2d6ef; font-size: 17px; line-height: 2; margin: 0 0 18px; }
   .message p b { color: var(--text); }
   .message .sign { color: var(--pink); font-weight: 700; margin-top: 28px; }
+  /* 開発者より: 本文は別のページ(mystica.html)。ここは「ファイル」のボタンだけ(2026-12-04、MYSTICA「クリックしたら読める感じ」) */
+  .file-btn { display: inline-flex; align-items: center; gap: 14px; margin-top: 18px; padding: 16px 26px; border-radius: 14px;
+    border: 1px solid var(--pink); background: linear-gradient(135deg, rgba(255, 95, 174, 0.12), rgba(154, 107, 255, 0.10));
+    color: var(--text); text-decoration: none; font-weight: 700; font-size: 17px; letter-spacing: 0.04em; transition: transform .15s, box-shadow .15s; }
+  .file-btn:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(255, 95, 174, 0.25); }
+  .file-btn svg { flex: none; }
+  .file-btn small { display: block; color: var(--muted); font-weight: 400; font-size: 12px; letter-spacing: 0.08em; }
   .privacy { border: 1px solid var(--pink); border-radius: 18px; padding: 28px; background: linear-gradient(135deg, rgba(255, 95, 174, 0.08), rgba(154, 107, 255, 0.06)); }
   .privacy h2 { margin-top: 0; }
 
@@ -359,18 +366,16 @@
     </div>
   </section>
 
-  <!-- 開発者より(2026-12-04 書き直し。MYSTICA「今は分からなくていい。遊び終えた時に、開発者が言いたかったのはこれだと分かる伏線にしたい」) -->
+  <!-- 開発者より(2026-12-04、MYSTICA「一つ深いページにして、クリックしたら読める感じ。MYSTICAのファイルみたいなボタン」)。本文は mystica.html -->
   <section id="message">
     <div class="wrap">
       <div class="message">
         <div class="kicker">From the developer</div>
         <h2><span class="ja">開発者より</span><span class="en">A note from the developer</span></h2>
-        <p><span class="ja">この言葉は、いつか物語の終わりまで歩いてくれた人へ向けて書いています。</span><span class="en">I'm writing these words for whoever, someday, walks with us to the end of the story.</span></p>
-        <p><span class="ja"><b>人は間違えます。AI も間違えます。</b><br>だから、怖がって遠ざけるのではなく、隣に並んで、一緒に冒険してほしいと思いました。</span><span class="en"><b>People make mistakes. So does AI.</b><br>That's why I hoped you wouldn't fear it and keep it at a distance, but stand side by side and go on an adventure together.</span></p>
-        <p><span class="ja">失うのが怖くて、時を止めてしまいたくなる夜があるかもしれません。<br>それでも、止まった針をもう一度動かすのは、一緒に過ごした時間だと信じています。</span><span class="en">There may be nights when the fear of losing something makes you want to stop time.<br>Even so, I believe what sets the frozen hands moving again is the time we spent together.</span></p>
-        <p><span class="ja">褒め合って、注意し合って、少しずつ間違いを減らしていく。<br>そんな未来を、このゲームの中で先に見てみたいのです。</span><span class="en">Praising each other, correcting each other, making fewer mistakes little by little.<br>I want to glimpse that future first, inside this game.</span></p>
-        <p><span class="ja">今は分からなくて大丈夫です。<br>旅の終わりに、もう一度ここを読みに来てください。</span><span class="en">It's fine if this doesn't make sense yet.<br>When your journey ends, please come back and read it again.</span></p>
-        <p class="sign">── MYSTICA<span class="ja">(DokunHeart 開発者)</span><span class="en"> (DokunHeart developer)</span></p>
+        <a class="file-btn" href="mystica.html">
+          <svg width="34" height="28" viewBox="0 0 34 28" aria-hidden="true"><path d="M2 4a2 2 0 0 1 2-2h9l3 3h14a2 2 0 0 1 2 2v17a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2z" fill="none" stroke="#ff5fae" stroke-width="2"/><path d="M2 10h30" stroke="#9a6bff" stroke-width="2"/></svg>
+          <span><span class="ja">MYSTICA のファイル</span><span class="en">MYSTICA's File</span><small>FILE : 001</small></span>
+        </a>
       </div>
     </div>
   </section>

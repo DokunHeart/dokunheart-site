@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- ===== 公式ページ: 開発者より(MYSTICA のファイル) =====
+     2026-12-04、MYSTICA「一つ深いページにして、クリックしたら読める感じ」。
+     今は分からなくていい。物語を遊び終えた人が、開発者の言いたかったことに気づく伏線の文。
+     守りの決まりは index.html と同じ(このページ自身のファイルと Google の文字だけ) -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>MYSTICA のファイル | DokunHeart</title>
+<meta name="description" content="DokunHeart 開発者より。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root { --bg: #0d0714; --line: #3a2452; --text: #f3ecfa; --muted: #b9a8cc; --pink: #ff5fae; --violet: #9a6bff; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--text); font-family: "Noto Sans JP", system-ui, sans-serif; line-height: 1.75; -webkit-font-smoothing: antialiased; }
+  html[lang="ja"] .en, html[lang="en"] .ja { display: none !important; }
+  a { color: var(--pink); }
+  .wrap { max-width: 820px; margin: 0 auto; padding: 0 20px; }
+  header.top { position: sticky; top: 0; z-index: 10; background: rgba(13, 7, 20, 0.82); backdrop-filter: blur(10px); border-bottom: 1px solid var(--line); }
+  header.top .wrap { max-width: 1080px; display: flex; align-items: center; justify-content: space-between; height: 56px; }
+  .logo { font-weight: 900; letter-spacing: 0.08em; font-size: 18px; color: var(--text); text-decoration: none; }
+  .logo span { color: var(--pink); }
+  .lang { border: 1px solid var(--line); background: transparent; color: var(--text); border-radius: 999px; padding: 4px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+
+  /* ファイルの見出し */
+  .file-head { padding: 64px 0 8px; text-align: center; }
+  .file-no { display: inline-block; border: 1px solid var(--line); border-radius: 999px; padding: 3px 14px; color: var(--muted); font-size: 12px; letter-spacing: 0.2em; }
+  h1 { font-size: clamp(28px, 5vw, 40px); font-weight: 900; margin: 14px 0 0; }
+  h1 b { background: linear-gradient(90deg, var(--pink), var(--violet)); -webkit-background-clip: text; background-clip: text; color: transparent; }
+
+  /* 本文: 1段ずつ、ゆっくり浮かび上がる */
+  .letter { margin: 40px 0 0; padding: 36px 0 24px; border-top: 1px solid var(--line); text-align: center; }
+  .letter p { color: #e2d6ef; font-size: 17px; line-height: 2.1; margin: 0 0 30px; opacity: 0; transform: translateY(8px); animation: rise 1.2s ease forwards; }
+  .letter p b { color: var(--text); }
+  .letter p:nth-child(1) { animation-delay: .2s; } .letter p:nth-child(2) { animation-delay: .9s; } .letter p:nth-child(3) { animation-delay: 1.6s; }
+  .letter p:nth-child(4) { animation-delay: 2.3s; } .letter p:nth-child(5) { animation-delay: 3.0s; } .letter p:nth-child(6) { animation-delay: 3.7s; }
+  @keyframes rise { to { opacity: 1; transform: none; } }
+  @media (prefers-reduced-motion: reduce) { .letter p { animation: none; opacity: 1; transform: none; } }
+  .letter .sign { color: var(--pink); font-weight: 700; margin-top: 40px; }
+
+  .back { text-align: center; padding: 16px 0 72px; }
+  .back a { display: inline-block; border: 1px solid var(--line); border-radius: 12px; padding: 10px 22px; color: var(--text); text-decoration: none; font-weight: 700; }
+  footer { border-top: 1px solid var(--line); padding: 28px 0 40px; color: var(--muted); font-size: 13px; text-align: center; }
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="./">DOKUN<span>HEART</span></a>
+    <button class="lang" id="lang" type="button">English</button>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="file-head">
+    <div class="file-no">FILE : 001</div>
+    <h1><span class="ja"><b>MYSTICA</b> のファイル</span><span class="en"><b>MYSTICA</b>'s File</span></h1>
+  </div>
+
+  <div class="letter">
+    <p><span class="ja">この言葉は、いつか物語の終わりまで歩いてくれた人へ向けて書いています。</span><span class="en">I'm writing these words for whoever, someday, walks with us to the end of the story.</span></p>
+    <p><span class="ja"><b>人は間違えます。AI も間違えます。</b><br>だから、怖がって遠ざけるのではなく、隣に並んで、一緒に冒険してほしいと思いました。</span><span class="en"><b>People make mistakes. So does AI.</b><br>That's why I hoped you wouldn't fear it and keep it at a distance, but stand side by side and go on an adventure together.</span></p>
+    <p><span class="ja">失うのが怖くて、時を止めてしまいたくなる夜があるかもしれません。<br>それでも、止まった針をもう一度動かすのは、一緒に過ごした時間だと信じています。</span><span class="en">There may be nights when the fear of losing something makes you want to stop time.<br>Even so, I believe what sets the frozen hands moving again is the time we spent together.</span></p>
+    <p><span class="ja">褒め合って、注意し合って、少しずつ間違いを減らしていく。<br>そんな未来を、このゲームの中で先に見てみたいのです。</span><span class="en">Praising each other, correcting each other, making fewer mistakes little by little.<br>I want to glimpse that future first, inside this game.</span></p>
+    <p><span class="ja">今は分からなくて大丈夫です。<br>旅の終わりに、もう一度ここを読みに来てください。</span><span class="en">It's fine if this doesn't make sense yet.<br>When your journey ends, please come back and read it again.</span></p>
+    <p class="sign">── MYSTICA<span class="ja">(DokunHeart 開発者)</span><span class="en"> (DokunHeart developer)</span></p>
+  </div>
+
+  <div class="back"><a href="./#message"><span class="ja">← トップへ戻る</span><span class="en">← Back to top</span></a></div>
+</main>
+
+<footer>© 2026 <span class="ja">DokunHeart合同会社</span><span class="en">DokunHeart LLC</span></footer>
+
+<script src="lang.js"></script>
+</body>
+</html>
